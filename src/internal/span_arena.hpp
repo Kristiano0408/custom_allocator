@@ -9,6 +9,7 @@ namespace allocator::medium
 {
     struct Span_arena
     {
+        void* owner; // Pointer to the owner of the arena (nullptr if global(allocator), else tcache)
         Span_arena* prev; // Pointer to the previous arena in the linked list
         Span_arena* next; // Pointer to the next arena in the linked list
         Free_list free_list; // Reference to the free list associated with this arena

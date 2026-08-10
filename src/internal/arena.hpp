@@ -10,6 +10,7 @@ namespace allocator::small
 
     struct alignas(16) Arena
     {
+        void* owner; // Pointer to the owner of the arena (nullptr if global(allocator), else tcache)
         Arena* prev = nullptr;
         Arena* next = nullptr;
         void* start;
