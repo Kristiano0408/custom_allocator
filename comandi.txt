@@ -1,0 +1,26 @@
+# Release (default, for VTune)
+cmake -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j$(nproc)
+./build/bin/bench
+
+# Debug (guard pages)
+cmake -B build-debug -DCMAKE_BUILD_TYPE=Debug
+cmake --build build-debug -j$(nproc)
+
+# Bench pure (no symbols)
+cmake -B build-bench -DCMAKE_BUILD_TYPE=Bench
+cmake --build build-bench -j$(nproc)
+
+
+
+source /opt/intel/oneapi/setvars.sh
+sudo sysctl kernel.yama.ptrace_scope=0 (/etc/sysctl.d/10-ptrace.conf)
+sudo sysctl kernel.perf_event_paranoid=1
+sudo sysctl kernel.kptr_restrict=0
+
+
+debugger
+export ZET_ENABLE_PROGRAM_DEBUGGING=1
+gdb-oneapi
+set env ONEAPI_DEVICE_SELECTOR=opencl:cpu
+run

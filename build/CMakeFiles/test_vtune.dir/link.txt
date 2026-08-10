@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/test_vtune.dir/test/test_vtune.cpp.o -o bin/test_vtune  libmyalloc.a 

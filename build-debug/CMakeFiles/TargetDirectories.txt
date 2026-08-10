@@ -1,0 +1,6 @@
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/myalloc.dir
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/bench.dir
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/test_correctness.dir
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/test_vtune.dir
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/edit_cache.dir
+/home/franco/Documents/PROGRAMMAZIONE/PROVA/build-debug/CMakeFiles/rebuild_cache.dir
