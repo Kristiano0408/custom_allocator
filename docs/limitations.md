@@ -5,6 +5,10 @@ piece focused on the single-threaded fast path; the items below are documented
 as known limitations, some of which are addressed in the
 [roadmap](roadmap.md).
 
+**Authorship.** The limitations and known issues are the author's findings; this
+document was drafted and polished with AI assistance (see the
+[README](../README.md#project-provenance-how-and-by-whom)).
+
 ---
 
 ## Threading

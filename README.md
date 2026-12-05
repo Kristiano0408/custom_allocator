@@ -118,6 +118,25 @@ Benchmark numbers and methodology: [docs/benchmarks.md](docs/benchmarks.md)
   [docs/roadmap.md](docs/roadmap.md);
 * ✋ known limitations: [docs/limitations.md](docs/limitations.md).
 
+## Project provenance (how and by whom)
+
+This project is **human-designed and human-implemented**, with AI assistance for
+documentation only:
+
+* **Design and implementation: human.** The allocator architecture (arena/slab/
+  size-class/tcache design), the C++ implementation, the benchmarks, the
+  profiling and the debugging of the single-threaded fast path are all original
+  work by Cristiano (the author). Every design decision — size-class
+  progression, bitmap lookup strategy, arena reuse — comes from the author's
+  analysis and experimentation.
+* **Documentation: AI-assisted.** The README, the `docs/` pages and the code
+  comments were drafted and polished with the help of an AI assistant to
+  produce clear, consistent English prose; the technical content is authored and
+  reviewed by the human author.
+
+In short: **a human-designed, human-implemented project, documented with AI
+assistance.**
+
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.

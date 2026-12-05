@@ -2,10 +2,14 @@
 
 This document describes the architecture of `myalloc`: a general-purpose memory
 allocator optimized for the small allocation range, built around arenas,
-slabs, size classes, bitmaps and a thread-local cache.
+slabs, size classes and bitmaps.
 
-It is written for the public repository and reflects the implementation as of
-the `multithreading` branch.
+It is written for the public repository and reflects the single-threaded
+implementation on the `main` branch.
+
+**Authorship.** The allocator design and its C++ implementation are original
+human work by the author; this document was drafted and polished with AI
+assistance for clarity and consistency (see the [README](../README.md#project-provenance-how-and-by-whom)).
 
 ---
 

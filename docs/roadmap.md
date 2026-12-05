@@ -4,6 +4,10 @@ This document describes the planned evolution of `myalloc`, in phases. The
 single-threaded allocator with its benchmark suite is the current baseline;
 the items below are the work in progress.
 
+**Authorship.** The phases, the design principles and the acceptance criteria
+below are the author's plan; the text was drafted and polished with AI
+assistance (see the [README](../README.md#project-provenance-how-and-by-whom)).
+
 ---
 
 ## Current status

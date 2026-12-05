@@ -2,6 +2,10 @@
 
 Methodology and results comparing `myalloc` against glibc `malloc`.
 
+**Authorship.** The benchmarks, workloads and profiling methodology are the
+author's; this document was drafted and polished with AI assistance (see the
+[README](../README.md#project-provenance-how-and-by-whom)).
+
 ---
 
 ## How to reproduce
