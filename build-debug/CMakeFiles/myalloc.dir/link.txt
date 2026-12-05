@@ -1,2 +1,0 @@
-/usr/bin/ar qc libmyalloc.a CMakeFiles/myalloc.dir/src/myalloc_internal.cpp.o CMakeFiles/myalloc.dir/src/malloc_small_helpers.cpp.o CMakeFiles/myalloc.dir/src/malloc_medium_helpers.cpp.o CMakeFiles/myalloc.dir/src/api.cpp.o
-/usr/bin/ranlib libmyalloc.a

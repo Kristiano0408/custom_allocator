@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/bench.dir/test/test.cpp.o -o bin/bench  libmyalloc.a 

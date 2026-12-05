@@ -1,3 +1,0 @@
-medium size gestione bitmap global per unità, e magariu afre array di bitap per arena free blcoks
-
-
