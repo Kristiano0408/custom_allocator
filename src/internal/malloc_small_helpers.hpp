@@ -190,6 +190,10 @@ ALLOCATOR_ALWAYS_INLINE Slab* slab_from_block(Block_header_small* block, const A
     return (Slab*)((char*)block - (block->n_block_in_slab * info.slot_size) - info.slab_meta);
 }
 
+// Forward declaration: try_allocate_from_tcache calls allocate_from_tcache,
+// which is defined below.
+ALLOCATOR_ALWAYS_INLINE void* allocate_from_tcache(Small_tcache& small_tcache, allocator::small::size_class_enum size_class);
+
 ALLOCATOR_ALWAYS_INLINE void* try_allocate_from_tcache(Tcache& tcache, allocator::small::size_class_enum size_class) 
 {
     Small_tcache& small_tcache = tcache.small_tcache;

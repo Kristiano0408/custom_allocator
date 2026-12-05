@@ -1,0 +1,55 @@
+# --- Build artifacts ---
+build/
+build-*/
+*.o
+*.o.d
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.obj
+*.exp
+*.lib
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+compile_commands.json
+.cache/
+
+# --- Profiles, debug dumps, data ---
+*.data
+*.dat
+perf.data*
+perf*.txt
+vgcore.*
+core.*
+*.stackdump
+gmon.out
+callgrind.out.*
+*.profraw
+*.profdata
+
+# --- Local binaries produced by test builds (keep sources!) ---
+test/test
+test/test_correctness
+test/test_glib
+test/test_my
+test/test_vtune_glib
+test/test_vtune_my
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Local-only docs (kept out of the public repo, they stay in the working tree) ---
+/DESIGN.md
+/FASE1_MULTITHREADED.md
+/comandi.txt
+/cose_da_fare.txt

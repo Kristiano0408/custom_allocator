@@ -123,10 +123,22 @@ target_compile_options(test_vtune PRIVATE
     -DNDEBUG
 )
 
+# --- multithread benchmark (myalloc vs glibc, N threads x ~100 MB) ---
+# Needs -pthread for std::thread. Bench-style flags (O3, no symbols) for
+# maximum throughput; override the build type if you want symbols for VTune.
+add_executable(bench_mt test/test_mt.cpp)
+target_link_libraries(bench_mt PRIVATE myalloc)
+target_include_directories(bench_mt PRIVATE
+    ${CMAKE_SOURCE_DIR}/include
+    ${CMAKE_SOURCE_DIR}/internal
+)
+target_compile_options(bench_mt PRIVATE ${MYALLOC_COMMON_FLAGS} -pthread)
+myalloc_set_build_flags(bench_mt)
+
 # =============================================================================
 # Output all binaries to build/bin
 # =============================================================================
-set_target_properties(bench test_correctness test_vtune
+set_target_properties(bench test_correctness test_vtune bench_mt
     PROPERTIES
     RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
 )
